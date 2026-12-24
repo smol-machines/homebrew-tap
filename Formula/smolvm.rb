@@ -1,7 +1,7 @@
 class Smolvm < Formula
   desc "Branchable microVMs for AI agents"
   homepage "https://github.com/smol-machines/smolvm"
-  version "1.45.3"
+  version "1.45.4"
   license "Apache-2.0"
 
   # smolvm formats ext4 storage disks with mkfs.ext4, which isn't native on macOS.
@@ -13,7 +13,7 @@ class Smolvm < Formula
   on_macos do
     on_arm do
       url "https://github.com/smol-machines/smolvm/releases/download/v#{version}/smolvm-#{version}-darwin-arm64.tar.gz"
-      sha256 "61b6ebec8ed1336116429a7e44a2433c5ad53129eed98cf4605b1de01ae9ff58"
+      sha256 "f350381898cd3b2b35f305049a3940a3b03634adcf2af4b2994c1136dd8d1c95"
     end
     # No macOS x86_64 build — smolvm targets Apple Silicon (Hypervisor.framework).
   end
@@ -21,11 +21,11 @@ class Smolvm < Formula
   on_linux do
     on_arm do
       url "https://github.com/smol-machines/smolvm/releases/download/v#{version}/smolvm-#{version}-linux-arm64.tar.gz"
-      sha256 "dd0e416afc3274daf474bdae7babd06c984f5392b866081439c0dd983e4aca09"
+      sha256 "ddedc90405d77f883cf65ed30234176a2a53a32f0dcebaff66b3b4ebea8de341"
     end
     on_intel do
       url "https://github.com/smol-machines/smolvm/releases/download/v#{version}/smolvm-#{version}-linux-x86_64.tar.gz"
-      sha256 "d1e9c4d39cb42ad2f6f1b6bc328c2c106d82082942133c031253a681829f7ec1"
+      sha256 "47c631c042f95bec223f9d367921a7c079c27b26245faaba7979b2daed036fb1"
     end
 
     # The Linux libkrun.so.1 ships without a RUNPATH, so smolvm-bin can't find
